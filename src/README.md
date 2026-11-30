@@ -6,12 +6,23 @@ Multichannel NPY Viewer
 
 To install the package from [PyPI](https://pypi.org/project/multichannel_npy_viewer/), follow the instructions below:
 
+### With pip
 
 ```bash
 pip install --upgrade multichannel_npy_viewer
 ```
 
 Execute `which multichannel-npy-viewer` to see where it was installed, probably in `/home/USERNAME/.local/bin/multichannel-npy-viewer`.
+
+### With pipx (recommended for desktop applications)
+
+```bash
+py -m pip install --user pipx
+py -m pipx ensurepath
+pipx install multichannel_npy_viewer
+```
+
+If you need to upgrade later: `pipx upgrade multichannel_npy_viewer`
 
 ### Using
 
@@ -20,6 +31,7 @@ To start, use the command below:
 ```bash
 multichannel-npy-viewer
 ```
+
 ## 2. More information
 
 If you want more information go to [doc](https://github.com/trucomanx/MultichannelNpyViewer/blob/main/doc) directory.
